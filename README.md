@@ -6,12 +6,21 @@ Do late deliveries coincide with lower reviews, and which buyers should a retent
 
 SQLite · Python · pandas · SciPy · Excel · Power Query · Power BI
 
+[![Monthly sales, order counts and late deliveries](https://shubhansh-daga-analytics.evenpier513.chatgpt.site/olist.jpg)](https://shubhansh-daga-analytics.evenpier513.chatgpt.site/olist.html)
+
 ## Findings
 
 - **96,478 delivered orders** generated R$13.22 million in merchandise value excluding freight.
-- Among 95,824 reviewed and dated orders, late deliveries scored **2.27 vs 4.29 stars** on time.
+- Among 95,824 reviewed and dated orders, late deliveries averaged **2.27 stars** compared with **4.29 stars** for on-time deliveries.
 - **2,801 buyers** returned within the sample, about 3% of 93,358 unique buyers.
 - Health and beauty led category sales at **R$1.23 million**.
+
+<details>
+<summary>Buyer segments and review scores by delivery status</summary>
+
+![Buyer segments and review scores by delivery status](https://shubhansh-daga-analytics.evenpier513.chatgpt.site/olist-ratings.jpg)
+
+</details>
 
 ![Two-page visual briefing from the analysis](https://shubhansh-daga-analytics.evenpier513.chatgpt.site/olist.gif)
 
